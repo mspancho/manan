@@ -1,1 +1,7 @@
 .superpowers/
+
+# Private: stays on this computer, never on GitHub or mananp.com
+.DS_Store
+/docs/
+/images/Manan_Pancholy_Resume.pdf
+/images/Pancholy_Manan_Resume.pdf
